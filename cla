@@ -8,3 +8,16 @@ search_box = driver.find_element(By.NAME, "q")
 search_box.send_keys("DevOps Lab")
 time.sleep(3)
 driver.quit()
+
+
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+
+driver = webdriver.Edge()
+driver.get("https://www.google.com")
+
+driver.find_element(By.NAME, "q")
+
+print("Test Passed")
+
+driver.quit()
